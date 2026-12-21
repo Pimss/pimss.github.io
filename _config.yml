@@ -58,12 +58,24 @@ content:
   - title: Experience # Title for the section
     layout: list # Type of content section (list/text)
     content:
+    - layout: left
+        title: Safran Tech
+        link: https://www.safran-group.com/fr/groupe/innovation/safran-tech
+        link_text: Safran Tech
+        sub_title: Research Engineer
+        caption: 2024 - now
+        #quote: >
+        description: | # this will include new lines to allow paragraphs
+           Developed Partial Element Equivalent Circuit (PEEC) tools for the electromagnetic simulation of complex 3D structures. Co-developed a SPICE-like linear circuit simulation tool, with a particular focus on highly coupled circuits, optimizing both memory footprint and system-building performance.
+           Designed and automated experimental test benches, including a lightning test bench integrating an oscilloscope, lightning generator, and robotic arm for 3D mapping of current distribution across structures. Also automated a Bulk Current Injection (BCI) test bench using open-source software. Designed and built a six-point characterization device to investigate the electrical conductivity anisotropy of composite fiber materials.
+           Additional responsibilities included supervising thesis projects and acting as the team's IT focal point for High-Performance Computing (HPC) resources. Also explored AI agent applications through proof-of-concept projects aimed at supporting and improving electrical modeling workflows.
+          
       - layout: left
         title: IRT Saint Exupéry
         link: https://www.irt-saintexupery.com
         link_text: IRT Saint Exupéry
         sub_title: PhD student
-        caption: 2021 - now
+        caption: 2021 - 2024
         #quote: >
         description: | # this will include new lines to allow paragraphs
           Developing tools and methodologies to predict by simulations the high frequency behavior of electric motors to increase the power density of electrical systems for electric aircraft (EMC, dV/dt, overvoltage, ...).
